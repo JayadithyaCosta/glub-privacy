@@ -31,6 +31,10 @@ These are used in the moment. They are not recorded and never leave your PC.
 - **Its settings:** the pet's position, mood, size and colours, your menu
   choices, the days it was first started and set up, whether you own Glub Pro,
   and your weather area if you chose one.
+- **Its diary:** a short page a day about what it did, what you did with it and
+  the weather, and notes for today's page. It never has the time of day in it,
+  what you typed or which programs you used. You can read it from the menu, and
+  delete it: it is the file `diary.txt`.
 - **A small log** of technical problems, to help the pet recover from a crash.
 - **Your calendar link**, if you connect a calendar.
 
