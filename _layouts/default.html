@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title }}</title>
-<meta name="description" content="What Glub, a desktop pet, does and does not do with your information.">
+<meta name="description" content="{{ page.description | default: 'What Glub, a desktop pet, does and does not do with your information.' }}">
 <link rel="icon" href="{{ '/glub.png' | relative_url }}">
 <style>
   :root { color-scheme: light dark; --bg: #fbfafc; --ink: #29203a; --link: #6a3fa8; --code: #ede7f5; }
