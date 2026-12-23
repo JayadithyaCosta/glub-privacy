@@ -50,7 +50,10 @@ page and save.
 ## Calendar reminders (optional, part of Glub Pro)
 
 When you choose **CONNECT CALENDAR**, Glub reads the text on your clipboard once,
-looking for a calendar link. If it is not one, Glub ignores it and keeps nothing.
+looking for a calendar link. If it is not one, Glub ignores it, keeps nothing and
+opens [a page in your browser](https://jayadithyacosta.github.io/glub-privacy/calendar)
+that shows where to find the link. GitHub hosts that page, and this one, and sees
+the visit as any website would.
 
 If it is, Glub saves the link and downloads that calendar about every nine
 minutes, straight from your calendar provider. The provider sees the request and
@@ -75,7 +78,7 @@ about their apps, which do not tell us who you are.
 
 We do not sell or share your information, because we do not have it. The only
 others involved are the ones above, and only when you use those features:
-Open-Meteo, your calendar provider and Microsoft.
+Open-Meteo, your calendar provider, GitHub and Microsoft.
 
 ## Seeing and deleting your information
 
