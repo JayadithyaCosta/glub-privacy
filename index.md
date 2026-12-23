@@ -21,8 +21,8 @@ To move around your screen sensibly, Glub looks at:
 - the size and position of windows, but not their titles or contents,
 - how long ago you last used the mouse or keyboard. This is a length of time
   only. Glub cannot see which keys you press.
-- your PC's clock, and its time zone if you choose **Near me** when setting up
-  weather.
+- your PC's clock, and its time zone: during setup, to offer weather near you,
+  and for calendar reminders, to get the times right.
 
 These are used in the moment. They are not recorded and never leave your PC.
 
