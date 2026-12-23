@@ -21,7 +21,7 @@ To move around your screen sensibly, Glub looks at:
 - the size and position of windows, but not their titles or contents,
 - how long ago you last used the mouse or keyboard. This is a length of time
   only. Glub cannot see which keys you press.
-- your PC's clock, and its time zone if you choose **HERE** when setting up
+- your PC's clock, and its time zone if you choose **Near me** when setting up
   weather.
 
 These are used in the moment. They are not recorded and never leave your PC.
@@ -44,12 +44,12 @@ weather about once an hour. The request contains the coordinates of that place,
 rounded to about 11 km. Like any website, Open-Meteo also sees your internet
 address. Its own privacy policy covers what it does with them.
 
-**To stop:** open **SETUP** from the pet's menu, choose **NONE** on the weather
+**To stop:** open **Setup** from the pet's menu, choose **None** on the weather
 page and save.
 
 ## Calendar reminders (optional, part of Glub Pro)
 
-When you choose **CONNECT CALENDAR**, Glub reads the text on your clipboard once,
+When you choose **Connect calendar**, Glub reads the text on your clipboard once,
 looking for a calendar link. If it is not one, Glub ignores it, keeps nothing and
 opens [a page in your browser](https://jayadithyacosta.github.io/glub-privacy/calendar)
 that shows where to find the link. GitHub hosts that page, and this one, and sees
@@ -63,7 +63,7 @@ and does not send them to anyone, and it cannot change your calendar.
 
 The link works like a password for reading your calendar, so keep it to yourself.
 
-**To stop:** choose **DISCONNECT CALENDAR**. This deletes the link. You can also
+**To stop:** choose **Disconnect calendar**. This deletes the link. You can also
 reset the link in your calendar provider's settings.
 
 ## Buying Glub Pro

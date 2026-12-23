@@ -10,7 +10,7 @@ Calendar reminders are part of Glub Pro. Glub reads your calendar through its
 private link. It can only read: it cannot change anything.
 
 1. Copy your calendar's link, as below, on a computer.
-2. Right-click Glub and choose **CONNECT CALENDAR**.
+2. Right-click Glub and choose **Connect calendar**.
 
 Glub tries the link straight away and tells you whether it worked.
 
@@ -48,7 +48,7 @@ Look for a link that ends in `.ics` or starts with `webcal://`.
 
 Anyone who has the link can read that calendar, so treat it like a password.
 
-- **To disconnect Glub:** right-click it and choose **DISCONNECT CALENDAR**. This
+- **To disconnect Glub:** right-click it and choose **Disconnect calendar**. This
   deletes the link from your computer.
 - **To make the link stop working:** in Google Calendar, choose **Reset** beside
   the secret address. In Outlook.com, choose **Unpublish**. In iCloud, turn off
@@ -57,7 +57,7 @@ Anyone who has the link can read that calendar, so treat it like a password.
 ## If it does not work
 
 - **Glub opened this page instead of connecting:** the last thing you copied was
-  not a calendar link. Copy the link, then choose **CONNECT CALENDAR** before you
+  not a calendar link. Copy the link, then choose **Connect calendar** before you
   copy anything else.
 - **"I couldn't reach that calendar":** check your internet connection, then copy
   the link again.
