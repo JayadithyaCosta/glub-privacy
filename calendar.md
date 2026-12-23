@@ -56,9 +56,9 @@ Anyone who has the link can read that calendar, so treat it like a password.
 
 ## If it does not work
 
-- **"Copy the secret link ending in .ics":** the last thing you copied was not a
-  calendar link. Copy the link, then choose CONNECT CALENDAR before you copy
-  anything else.
+- **Glub opened this page instead of connecting:** the last thing you copied was
+  not a calendar link. Copy the link, then choose **CONNECT CALENDAR** before you
+  copy anything else.
 - **"I couldn't reach that calendar":** check your internet connection, then copy
   the link again.
 - **A new event is missing:** Glub can take about ten minutes to notice it.
